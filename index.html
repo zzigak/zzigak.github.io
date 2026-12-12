@@ -125,54 +125,40 @@ h2.sec{display:inline-block;margin:3.25rem 0 .5rem;padding-bottom:.25rem;border-
 .bio a img.logo,.note a.dl img.logo{height:1.18em!important;width:auto!important;vertical-align:-.2em!important;margin:0 .24em 0 .02em!important}
 .bio a svg.ico,.note a.dl svg.ico{width:1em;height:1em;vertical-align:-.13em;margin:0 .28em 0 .02em}
 
-/* ---- profile, then About and Publications in one column ---- */
-.page{max-width:calc(var(--col,905px) + 40px);margin:0 auto;padding:3.75rem 20px 7rem}
-.profile{display:grid;grid-template-columns:190px minmax(0,1fr);gap:2.25rem;align-items:center}
-.profile .portrait{width:190px;height:auto;aspect-ratio:1068 / 1241;object-position:50% 50%}
-.profile .name{font-size:1.75rem;margin:0 0 .75rem}
-.profile .role{margin-bottom:.25rem}
-.profile .research{margin-top:.75rem}
-.profile .email{margin:1rem 0 0;font-size:15px}
-.profile .email a{color:var(--ink)}
-.profile .email svg{display:inline-block;width:1em;height:1em;vertical-align:-.14em;margin-right:.35em;color:var(--muted)}
-.profile .social{margin-top:.6rem}
-.about{margin:2.5rem 0 0}
-.about h2.sec{margin-top:0;margin-bottom:1rem}
-.main h2.sec{margin-top:2.5rem}
-@media (max-width:40rem){
-  .page{padding:1.75rem 1.1rem 5rem}
-  .profile{grid-template-columns:112px minmax(0,1fr);gap:1.25rem;align-items:start}
-  .profile .portrait{width:112px}
-  .profile .name{font-size:1.5rem;margin-bottom:.6rem}
-  .profile .role,.profile .advisers,.profile .research{font-size:15.5px}
-  .profile .social{gap:.5rem .9rem}
-  .about,.main h2.sec{margin-top:2rem}
+.page{display:grid;grid-template-columns:330px minmax(0,var(--col,905px));column-gap:3.5rem;justify-content:center;
+  padding:3.75rem 20px 7rem}
+.side{position:sticky;top:3rem;align-self:start}
+/* narrower and a little taller than the 330px square: 300px wide at the photo's own proportions (1068x1241) */
+.side .portrait{width:300px;aspect-ratio:1068 / 1241;object-position:50% 50%}
+.side .bio p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.side .name{font-size:1.75rem;margin:1.15rem 0 .75rem}
+.side .bio p{font-size:15.5px}
+.side .social{gap:.35rem .95rem;font-size:14.5px}
+.main h2.sec{margin-top:0}
+@media (max-width:62rem){
+  .page{grid-template-columns:minmax(0,1fr);max-width:47rem;margin:0 auto}
+  .side{position:static;display:grid;grid-template-columns:150px 1fr;grid-template-areas:"pic name" "pic social" "bio bio";
+    column-gap:1.4rem;align-items:center}
+  .side .portrait{grid-area:pic;width:100%;aspect-ratio:1;object-position:50% 25%}
+  .side .bio p{text-align:left}  /* justified text opens wide gaps in a phone-width column */
+  .side .name{grid-area:name;align-self:end;margin:0 0 .3rem}
+  .side .social{grid-area:social;align-self:start;margin:0}
+  .side .bio{grid-area:bio;margin-top:1.2rem}
+  .main h2.sec{margin-top:2.75rem}
 }
-@media (max-width:30rem){
-  .profile{grid-template-columns:1fr;gap:1.25rem}
-  .profile .portrait{width:140px}
+@media (max-width:40rem){
+  .page{padding:1.75rem 1.1rem 10rem}
+  .side{grid-template-columns:1fr 96px;grid-template-areas:"name pic" "bio bio" "social social";column-gap:1rem}
+  .side .name{align-self:center;margin:0}
+  .side .social{margin-top:.9rem}
+  .side .name{font-size:1.5rem}
+  .main h2.sec{margin-top:2.5rem}
 }
 </style>
 </head>
 <body>
 <div class="page">
-<header class="profile">
-  <img class="portrait" src="image/ziga_graduation_narrow.png" alt="Žiga Kovačič" width="190" height="221">
-  <div class="profile-copy">
-    <h1 class="name">Žiga Kovačič</h1>
-    <div class="bio">
-    <p class="role">First-year CS PhD student at <a class="org" href="https://cs.stanford.edu/"><img class="logo" src="image/logos/stanford.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Stanford</a></p>
-    <p class="advisers">Working with <a href="https://jiajunwu.com/">Jiajun Wu</a> and <a href="https://stanford.edu/~gordonwz/">Gordon Wetzstein</a></p>
-    <p class="research">I work on learned physical simulation and world models.</p>
-    </div>
-    <p class="email"><a href="mailto:ziga@stanford.edu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h13v9h-13z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 3.8 8 8.6l6.2-4.8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>ziga@stanford.edu</a></p>
-    <ul class="social"><li><a href="https://github.com/zzigak"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .2a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7 0-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.6 7.6 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.5 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 .2"/></svg>GitHub</a></li><li><a href="https://scholar.google.com/citations?user=EgGCu2wAAAAJ"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 .5 6.5 8 11.5l6-4v4.2h1.4V6.5z"/><path fill="currentColor" d="M3.6 9.6v2.6C4.8 13.6 6.3 14.3 8 14.3s3.2-.7 4.4-2.1V9.6L8 12.5z"/></svg>Scholar</a></li><li><a href="pdf/Resume.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5h6l3 3v10h-9z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 8h5M5.5 10.5h5M5.5 5.5h2.5" stroke="currentColor" stroke-width="1.2"/></svg>CV</a></li><li><a href="https://x.com/zzigakovacic"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M12.2 1.3h2.2L9.6 6.8l5.6 7.9h-4.4L7.4 9.9l-3.9 4.8H1.3l5.1-5.9L1 1.3h4.5l3.1 4.4zm-.8 12.1h1.2L4.7 2.6H3.4z"/></svg>X</a></li></ul>
-  </div>
-</header>
-<section class="about bio" aria-labelledby="about">
-  <h2 class="sec" id="about">About</h2>
-  <p>I'm interested in getting learned simulators and world models to operate at the right level of abstraction. Previously, I was an undergrad at <a class="org" href="https://www.cs.cornell.edu/"><img class="logo" src="image/logos/cornell.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Cornell</a>, working with <a href="https://www.cs.cornell.edu/~ellisk/">Kevin Ellis</a>.</p>
-</section>
+<aside class="side"><img class="portrait" src="image/ziga_graduation_narrow.png" alt="Žiga Kovačič"><h1 class="name">Žiga Kovačič</h1><div class="bio"><p>I'm a first-year CS PhD student at <a class="org" href="https://cs.stanford.edu/"><img class="logo" src="image/logos/stanford.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Stanford</a>, currently advised by <a href="https://jiajunwu.com/">Jiajun Wu</a>. I work on learned physical simulation and world models, and on getting them to operate at the right level of abstraction. Before that I was an undergrad at <a class="org" href="https://www.cs.cornell.edu/"><img class="logo" src="image/logos/cornell.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Cornell</a>, working with <a href="https://www.cs.cornell.edu/~ellisk/">Kevin Ellis</a>.</p></div><ul class="social"><li><a href="mailto:ziga@stanford.edu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h13v9h-13z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 3.8 8 8.6l6.2-4.8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Email</a></li><li><a href="https://github.com/zzigak"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .2a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7 0-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.6 7.6 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.5 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 .2"/></svg>GitHub</a></li><li><a href="https://scholar.google.com/citations?user=EgGCu2wAAAAJ"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 .5 6.5 8 11.5l6-4v4.2h1.4V6.5z"/><path fill="currentColor" d="M3.6 9.6v2.6C4.8 13.6 6.3 14.3 8 14.3s3.2-.7 4.4-2.1V9.6L8 12.5z"/></svg>Scholar</a></li><li><a href="pdf/Resume.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5h6l3 3v10h-9z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 8h5M5.5 10.5h5M5.5 5.5h2.5" stroke="currentColor" stroke-width="1.2"/></svg>CV</a></li><li><a href="https://x.com/zzigakovacic"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M12.2 1.3h2.2L9.6 6.8l5.6 7.9h-4.4L7.4 9.9l-3.9 4.8H1.3l5.1-5.9L1 1.3h4.5l3.1 4.4zm-.8 12.1h1.2L4.7 2.6H3.4z"/></svg>X</a></li></ul></aside>
 <main class="main"><h2 class="sec" id="publications">Publications</h2>
 <p class="note">See <a class="dl" href="https://scholar.google.com/citations?user=EgGCu2wAAAAJ"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 .5 6.5 8 11.5l6-4v4.2h1.4V6.5z"/><path fill="currentColor" d="M3.6 9.6v2.6C4.8 13.6 6.3 14.3 8 14.3s3.2-.7 4.4-2.1V9.6L8 12.5z"/></svg>Google Scholar</a> for the most up-to-date list.</p>
 <div class="list on l-ando" data-l="ando">
