@@ -1,0 +1,32 @@
+{
+  "librarian": {
+    "poster": "/Users/zzigak/Desktop/posters/NeurIPS 2026 Librarian print/Librarian poster 21 - Slide 4 - poster blue - open plots.pdf",
+    "page": 1,
+    "inputRect": [
+      70.0,
+      510.0,
+      680.0,
+      980.0
+    ],
+    "libraryRect": [
+      2948.0,
+      510.0,
+      3544.0,
+      995.0
+    ],
+    "treatment": "Exact PDF region rendering; wide composes the before and after diagram regions."
+  },
+  "4dcodebench": {
+    "wide": "https://4dcodebench.com/logos/bunny/logo_a.png",
+    "paperReviewed": "https://arxiv.org/pdf/2610.03715"
+  },
+  "mpmworlds": {
+    "sourcePage": "mpmworlds/index.html",
+    "clips": [
+      "videos/candidate_1752771365446_seed_25_01_24/gt.mp4",
+      "videos/candidate_1752767197403_seed_13_23_19/gt.mp4"
+    ],
+    "square": "Focused ground-truth scene with colored materials and rotating colliders, 3.8 seconds at 20 fps",
+    "wide": "Two ground-truth simulations side by side, 3.8 seconds at 20 fps; full square frames preserved in 16:9 canvas"
+  }
+}

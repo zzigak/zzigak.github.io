@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-e="ando" data-font="own" data-sm="own" data-ts="own" data-wt="own" data-wa="400" data-wm="700" data-wv="400" data-wl="own" data-hl="sticker" data-th="own" data-wn="600" data-wb="400" data-paper="white" data-hs="28" style="--wa:400;--wm:700;--wv:400;--wn:600;--wb:400;--hs:28px;--col:905px">
+<html data-publication-style="hybrid" lang="en" data-peef-enabled="false" data-e="ando" data-font="own" data-sm="own" data-ts="own" data-wt="own" data-wa="400" data-wm="700" data-wv="400" data-wl="own" data-hl="sticker" data-th="own" data-wn="600" data-wb="400" data-paper="white" data-hs="28" style="--wa:400;--wm:700;--wv:400;--wn:600;--wb:400;--hs:28px;--col:905px" data-saved-publication-style="square-muted" data-entry-image="square" data-entry-image-size="current" data-entry-font="current" data-entry-links="bracketed" data-entry-underline="preset" data-entry-venue="italic" data-entry-color="preset" data-entry-frame="preset" data-entry-spacing="preset" data-entry-metadata="preset" data-entry-author="preset" data-entry-custom-images="true" data-entry-resolved-image="square">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -94,6 +94,7 @@ html[data-th="square"]{--tw:100px;--th:100px}
   .entry .lead{margin-left:1rem;font-size:14.9px}
 }
 
+html[data-paper="cream"]{--paper:#fffbf0}
 html[data-paper="white"]{--paper:#ffffff}
 html[data-paper="offwhite"]{--paper:#fafafa}
 html[data-paper="light"]{--paper:#f3f3f1}
@@ -128,8 +129,8 @@ h2.sec{display:inline-block;margin:3.25rem 0 .5rem;padding-bottom:.25rem;border-
 .page{display:grid;grid-template-columns:330px minmax(0,var(--col,905px));column-gap:3.5rem;justify-content:center;
   padding:3.75rem 20px 7rem}
 .side{position:sticky;top:3rem;align-self:start}
-/* narrower and a little taller than the 330px square: 300px wide at the photo's own proportions (1068x1241) */
-.side .portrait{width:300px;aspect-ratio:1068 / 1241;object-position:50% 50%}
+/* Both portrait options use the same square crop. */
+.side .portrait{width:300px;aspect-ratio:1;object-position:50% 42%}
 .side .bio p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .side .name{font-size:1.75rem;margin:1.15rem 0 .75rem}
 .side .bio p{font-size:15.5px}
@@ -155,28 +156,194 @@ h2.sec{display:inline-block;margin:3.25rem 0 .5rem;padding-bottom:.25rem;border-
   .main h2.sec{margin-top:2.5rem}
 }
 </style>
+<link rel="stylesheet" href="playground.css">
+<link rel="stylesheet" href="publication-styles.css?v=0b3cf97baab4">
+<link rel="stylesheet" href="publication-options.css?v=133c7072b794">
+<script src="js/appearance.js?v=affda8ae3e2e" defer></script>
+<script src="js/publication-media.js?v=cd366e72cf70" defer></script>
+<script src="js/cloth-contact.js" defer></script>
+<script src="js/cloth-model.js" defer></script>
+<script src="js/cloth.js" defer></script>
+<script src="js/peef.js" defer></script>
 </head>
 <body>
 <div class="page">
-<aside class="side"><img class="portrait" src="image/ziga_graduation_narrow.png" alt="Žiga Kovačič"><h1 class="name">Žiga Kovačič</h1><div class="bio"><p>I'm a first-year CS PhD student at <a class="org" href="https://cs.stanford.edu/"><img class="logo" src="image/logos/stanford.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Stanford</a>, currently advised by <a href="https://jiajunwu.com/">Jiajun Wu</a>. I work on learned physical simulation and world models, and on getting them to operate at the right level of abstraction. Before that I was an undergrad at <a class="org" href="https://www.cs.cornell.edu/"><img class="logo" src="image/logos/cornell.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Cornell</a>, working with <a href="https://www.cs.cornell.edu/~ellisk/">Kevin Ellis</a>.</p></div><ul class="social"><li><a href="mailto:ziga@stanford.edu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h13v9h-13z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 3.8 8 8.6l6.2-4.8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Email</a></li><li><a href="https://github.com/zzigak"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .2a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7 0-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.6 7.6 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.5 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 .2"/></svg>GitHub</a></li><li><a href="https://scholar.google.com/citations?user=EgGCu2wAAAAJ"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 .5 6.5 8 11.5l6-4v4.2h1.4V6.5z"/><path fill="currentColor" d="M3.6 9.6v2.6C4.8 13.6 6.3 14.3 8 14.3s3.2-.7 4.4-2.1V9.6L8 12.5z"/></svg>Scholar</a></li><li><a href="pdf/Resume.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5h6l3 3v10h-9z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 8h5M5.5 10.5h5M5.5 5.5h2.5" stroke="currentColor" stroke-width="1.2"/></svg>CV</a></li><li><a href="https://x.com/zzigakovacic"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M12.2 1.3h2.2L9.6 6.8l5.6 7.9h-4.4L7.4 9.9l-3.9 4.8H1.3l5.1-5.9L1 1.3h4.5l3.1 4.4zm-.8 12.1h1.2L4.7 2.6H3.4z"/></svg>X</a></li></ul></aside>
+<aside class="side"><div class="portrait-stage" id="portrait-stage">
+  <img class="portrait" id="portrait" src="image/ziga_hats.jpg" alt="Žiga Kovačič wearing a stack of hats" width="300" height="300">
+  <canvas id="cloth" tabindex="0" aria-label="Žiga Kovačič's portrait as cloth. Drag to fold it; double-click to reset." aria-describedby="cloth-help"></canvas>
+  <button type="button" class="cloth-reset" id="cloth-reset" title="Reset photo" aria-label="Reset photo">↺</button>
+  <span id="cloth-help" class="sr-only">Drag the image to lift and fold it. Arrow keys move a corner. Space or Escape releases it. Double-click to reset.</span>
+  <span id="cloth-status" class="sr-only" role="status"></span>
+</div><h1 class="name">Žiga Kovačič</h1><div class="bio"><p>I'm a first-year CS PhD student at <a class="org" href="https://cs.stanford.edu/"><img class="logo" src="image/logos/stanford.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Stanford</a>, currently advised by <a href="https://jiajunwu.com/">Jiajun Wu</a>. I work on learned physical simulation and world models, and on getting them to operate at the right level of abstraction. Before that I was an undergrad at <a class="org" href="https://www.cs.cornell.edu/"><img class="logo" src="image/logos/cornell.svg" alt="" style="display:inline-block;height:1.05em;width:auto;vertical-align:-.16em;margin:0 .22em 0 .04em">Cornell</a>, working with <a href="https://www.cs.cornell.edu/~ellisk/">Kevin Ellis</a>.</p></div><ul class="social"><li><a href="mailto:ziga@stanford.edu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h13v9h-13z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.8 3.8 8 8.6l6.2-4.8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Email</a></li><li><a href="https://github.com/zzigak"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .2a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7 0-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.6 7.6 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.5 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 .2"/></svg>GitHub</a></li><li><a href="https://scholar.google.com/citations?user=EgGCu2wAAAAJ"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 .5 6.5 8 11.5l6-4v4.2h1.4V6.5z"/><path fill="currentColor" d="M3.6 9.6v2.6C4.8 13.6 6.3 14.3 8 14.3s3.2-.7 4.4-2.1V9.6L8 12.5z"/></svg>Scholar</a></li><li><a href="pdf/Resume.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.5h6l3 3v10h-9z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 8h5M5.5 10.5h5M5.5 5.5h2.5" stroke="currentColor" stroke-width="1.2"/></svg>CV</a></li><li><a href="https://x.com/zzigakovacic"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M12.2 1.3h2.2L9.6 6.8l5.6 7.9h-4.4L7.4 9.9l-3.9 4.8H1.3l5.1-5.9L1 1.3h4.5l3.1 4.4zm-.8 12.1h1.2L4.7 2.6H3.4z"/></svg>X</a></li></ul></aside>
 <main class="main"><h2 class="sec" id="publications">Publications</h2>
 <p class="note">See <a class="dl" href="https://scholar.google.com/citations?user=EgGCu2wAAAAJ"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5 .5 6.5 8 11.5l6-4v4.2h1.4V6.5z"/><path fill="currentColor" d="M3.6 9.6v2.6C4.8 13.6 6.3 14.3 8 14.3s3.2-.7 4.4-2.1V9.6L8 12.5z"/></svg>Google Scholar</a> for the most up-to-date list.</p>
-<div class="list on l-ando" data-l="ando">
-<article class="pa hl"><a class="media" href="https://4dcodebench.com/"><video class="thumb" autoplay loop muted playsinline preload="metadata" src="video/4dcodebench.mp4"></video></a><div class="pa-body"><h5 class="tt"><a href="https://4dcodebench.com/">4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes</a></h5><h6 class="pa-sub au"><a href="https://ruihong04.github.io/">Ruihong Shen</a>*, <u class="me">Žiga Kovačič</u>*, <a href="https://kulits.github.io/">Peter Kulits</a>*, <a href="https://xingruiwang.github.io/">Xingrui Wang</a>, <a href="https://profiles.stanford.edu/zizhang-li">Zizhang Li</a>, <a href="https://cocosci.mit.edu/josh-tenenbaum/">Joshua B. Tenenbaum</a>, <a href="https://www.cs.jhu.edu/~ayuille/">Alan Yuille</a>, <a href="https://beckschen.github.io/">Jieneng Chen</a>, <a href="https://jiajunwu.com/">Jiajun Wu</a></h6><h6 class="pa-sub ve">arXiv 2026</h6><div class="pa-links"><a class="pl" href="https://4dcodebench.com/">Project</a>
+<div class="list on l-ando" id="publication-list" data-l="ando">
+<article class="pa hl"><a class="media" data-publication-media="4dcodebench" href="https://4dcodebench.com/"><video class="thumb" autoplay loop muted playsinline preload="metadata" src="video/4dcodebench.mp4"></video></a><div class="pa-body"><h5 class="tt"><a href="https://4dcodebench.com/">4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes</a></h5><h6 class="pa-sub au"><a href="https://ruihong04.github.io/">Ruihong Shen</a>*, <u class="me">Žiga Kovačič</u>*, <a href="https://kulits.github.io/">Peter Kulits</a>*, <a href="https://xingruiwang.github.io/">Xingrui Wang</a>, <a href="https://profiles.stanford.edu/zizhang-li">Zizhang Li</a>, <a href="https://cocosci.mit.edu/josh-tenenbaum/">Joshua B. Tenenbaum</a>, <a href="https://www.cs.jhu.edu/~ayuille/">Alan Yuille</a>, <a href="https://beckschen.github.io/">Jieneng Chen</a>, <a href="https://jiajunwu.com/">Jiajun Wu</a></h6><div class="publication-meta"><h6 class="pa-sub ve">ICLR 2027</h6><div class="pa-links"><a class="pl" href="https://4dcodebench.com/">Project</a>
 <a class="pl" href="https://4dcodebench.com/4dcodebench.pdf">Paper</a>
 <a class="pl" href="https://huggingface.co/4DCodeBench">Data</a>
-<a class="pl" href="https://github.com/4DCodeBench/4DCodeBench">Code</a></div></div></article>
-<article class="pa"><a class="media" href="https://zzigak.github.io/mpmworlds/"><video class="thumb" autoplay loop muted playsinline preload="metadata" src="mpmworlds/dataset_demo_spiral_2_web_169.mp4"></video></a><div class="pa-body"><h5 class="tt"><a href="https://zzigak.github.io/mpmworlds/">MPMWorlds: MPM Simulations for Inferring and Extrapolating Physical Dynamics</a></h5><h6 class="pa-sub au"><u class="me">Žiga Kovačič</u>, Kevin Ellis</h6><h6 class="pa-sub ve">arXiv 2026</h6><div class="pa-links"><a class="pl" href="https://zzigak.github.io/mpmworlds/">Project</a>
-<a class="pl" href="https://arxiv.org/abs/2606.01538">Paper</a></div></div></article>
-<article class="pa"><a class="media" href="https://phys-sim-book.github.io/"><img class="thumb" src="image/book.png" alt="" loading="lazy"></a><div class="pa-body"><h5 class="tt"><a href="https://phys-sim-book.github.io/">Physics-Based Simulation</a></h5><h6 class="pa-sub au">Minchen Li, Chenfanfu Jiang, Zhaofeng Luo, <u class="me">Žiga Kovačič</u>, Wenxin Du, Chang Yu, Tianyi Xie</h6><h6 class="pa-sub ve">Online book, v1.0.3, 2026</h6><div class="pa-links"><a class="pl" href="https://phys-sim-book.github.io/">Book</a>
-<a class="pl" href="https://github.com/phys-sim-book/solid-sim-tutorial">Code</a></div></div></article>
-<article class="pa"><a class="media" href="https://zzigak.github.io/librarian/"><img class="thumb" src="image/refactoring_square.png" alt="" loading="lazy"></a><div class="pa-body"><h5 class="tt"><a href="https://zzigak.github.io/librarian/">Refactoring Code Through Library Design</a></h5><h6 class="pa-sub au"><u class="me">Žiga Kovačič</u>*, Justin T. Chiu*, Celine Lee, Wenting Zhao, Kevin Ellis</h6><h6 class="pa-sub ve">NeurIPS 2026 (DL4C @ NeurIPS 2025)</h6><div class="pa-links"><a class="pl" href="https://zzigak.github.io/librarian/">Project</a>
+<a class="pl" href="https://github.com/4DCodeBench/4DCodeBench">Code</a></div></div><p class="publication-summary">A benchmark for coding agents that reconstruct dynamic 3D scenes from video as executable graphics programs.</p></div></article>
+<article class="pa"><a class="media" data-publication-media="mpmworlds" href="https://zzigak.github.io/mpmworlds/"><video class="thumb" autoplay loop muted playsinline preload="metadata" src="image/publications/mpmworlds-square.mp4?v=089093285f" poster="image/publications/mpmworlds-square.jpg?v=59fa08804f"></video></a><div class="pa-body"><h5 class="tt"><a href="https://zzigak.github.io/mpmworlds/">MPMWorlds: MPM Simulations for Inferring and Extrapolating Physical Dynamics</a></h5><h6 class="pa-sub au"><u class="me">Žiga Kovačič</u>, Kevin Ellis</h6><div class="publication-meta"><h6 class="pa-sub ve">ICLR 2027</h6><div class="pa-links"><a class="pl" href="https://zzigak.github.io/mpmworlds/">Project</a>
+<a class="pl" href="https://arxiv.org/abs/2606.01538">Paper</a></div></div><p class="publication-summary">A dataset of 2D MPM simulations for studying how code generation and video diffusion infer physical dynamics and extrapolate motion.</p></div></article>
+<article class="pa"><a class="media" href="https://phys-sim-book.github.io/"><img class="thumb" src="image/book.png" alt="" loading="lazy"></a><div class="pa-body"><h5 class="tt"><a href="https://phys-sim-book.github.io/">Physics-Based Simulation</a></h5><h6 class="pa-sub au">Minchen Li, Chenfanfu Jiang, Zhaofeng Luo, <u class="me">Žiga Kovačič</u>, Wenxin Du, Chang Yu, Tianyi Xie</h6><div class="publication-meta"><h6 class="pa-sub ve">Online book, v1.0.3, 2026</h6><div class="pa-links"><a class="pl" href="https://phys-sim-book.github.io/">Book</a>
+<a class="pl" href="https://github.com/phys-sim-book/solid-sim-tutorial">Code</a></div></div><p class="publication-summary">An open book on physics-based simulation, with implementations and tutorials for learning the underlying methods.</p></div></article>
+<article class="pa"><a class="media" data-publication-media="librarian" href="https://zzigak.github.io/librarian/"><img class="thumb" src="image/publications/librarian-square.png?v=9ed02d6599" alt="" loading="lazy"></a><div class="pa-body"><h5 class="tt"><a href="https://zzigak.github.io/librarian/">Refactoring Code Through Library Design</a></h5><h6 class="pa-sub au"><u class="me">Žiga Kovačič</u>*, Justin T. Chiu*, Celine Lee, Wenting Zhao, Kevin Ellis</h6><div class="publication-meta"><h6 class="pa-sub ve">NeurIPS 2026 (DL4C @ NeurIPS 2025)</h6><div class="pa-links"><a class="pl" href="https://zzigak.github.io/librarian/">Project</a>
 <a class="pl" href="https://zzigak.github.io/librarian/paper.pdf">Paper</a>
 <a class="pl" href="https://github.com/code-refactor/Librarian">Method</a>
-<a class="pl" href="https://github.com/code-refactor/minicode">Benchmark</a></div></div></article>
-<article class="pa"><a class="media" href="https://pocket-timelapse.github.io/"><video class="thumb" autoplay loop muted playsinline preload="metadata" src="video/ptl.mp4"></video></a><div class="pa-body"><h5 class="tt"><a href="https://pocket-timelapse.github.io/">Pocket Time-Lapse</a></h5><h6 class="pa-sub au">Eric M. Chen, <u class="me">Žiga Kovačič</u>, Madhav Aggarwal, Abe Davis</h6><h6 class="pa-sub ve">ACM SIGGRAPH Conference Papers 2025</h6><div class="pa-links"><a class="pl" href="https://pocket-timelapse.github.io/">Project</a>
-<a class="pl" href="https://github.com/abedavis/pocket-time-lapse-registration">Code</a></div></div></article></div>
+<a class="pl" href="https://github.com/code-refactor/minicode">Benchmark</a></div></div><p class="publication-summary">Librarian refactors specialized programs into reusable libraries, guided by measures of code size and human refactoring preferences.</p></div></article>
+<article class="pa"><a class="media" href="https://pocket-timelapse.github.io/"><video class="thumb" autoplay loop muted playsinline preload="metadata" src="video/ptl.mp4"></video></a><div class="pa-body"><h5 class="tt"><a href="https://pocket-timelapse.github.io/">Pocket Time-Lapse</a></h5><h6 class="pa-sub au">Eric M. Chen, <u class="me">Žiga Kovačič</u>, Madhav Aggarwal, Abe Davis</h6><div class="publication-meta"><h6 class="pa-sub ve">ACM SIGGRAPH 2025</h6><div class="pa-links"><a class="pl" href="https://pocket-timelapse.github.io/">Project</a>
+<a class="pl" href="https://github.com/abedavis/pocket-time-lapse-registration">Code</a></div></div><p class="publication-summary">Reconstructing long-term changes in real scenes from casual phone panoramas captured across days, seasons, and years.</p></div></article></div>
+
 </main>
 </div>
+<div class="peef-playground" id="peef-playground" hidden>
+  <img class="peef-fallback" src="image/peef-unimpressed.png" alt="Unimpressed Peef" width="280" height="215" loading="lazy">
+  <canvas id="peef-cloth" tabindex="0" aria-label="Unimpressed Peef as cloth. Drag to move and fold; double-click to reset." aria-describedby="peef-help"></canvas>
+  <button type="button" id="ai-slop" title="Drag me">AI SLOP</button>
+  <span id="peef-help" class="sr-only">Peef and AI SLOP can move independently around this space. Drag Peef to fold it; double-click to reset.</span>
+  <span id="peef-status" class="sr-only" role="status"></span>
+</div>
+<details class="appearance" id="appearance">
+  <summary>Appearance <span aria-hidden="true">↗</span></summary>
+  <div class="appearance-panel">
+    <p class="appearance-title">Try it on</p>
+    <fieldset><legend>Photo</legend>
+      <button class="photo-choice" type="button" data-photo="graduation" aria-pressed="false"><img src="image/ziga_graduation_narrow.png" alt="" width="64" height="64"><span>Graduation</span></button>
+      <button class="photo-choice" type="button" data-photo="hats" aria-pressed="true"><img src="image/ziga_hats.jpg" alt="" width="64" height="64"><span>Many hats</span></button>
+    </fieldset>
+    <fieldset class="peef-choices" id="peef-settings" hidden><legend>Peef</legend>
+      <label class="sr-only" for="peef-image">Peef image</label>
+      <select id="peef-image"><option value="meme">Unimpressed</option><option value="peef">Paws up</option></select>
+    </fieldset>
+    <fieldset class="paper-choices"><legend>Theme</legend>
+      <button type="button" data-paper-choice="white" aria-pressed="true"><i style="background:#fff"></i>Light</button>
+      <button type="button" data-paper-choice="black" aria-pressed="false"><i style="background:#000"></i>Dark</button>
+    </fieldset>
+    <fieldset class="saved-publication-choices"><legend>Publication style</legend>
+      <div class="publication-style-buttons saved-publication-buttons" role="group" aria-label="Saved publication styles">
+        <button type="button" data-saved-publication="square-dark" aria-pressed="false"><strong>Square · dark text</strong><span>Original square size · dark authors</span></button>
+        <button type="button" data-saved-publication="square-muted" aria-pressed="true"><strong>Square · muted text</strong><span>Original square size · muted authors</span></button>
+        <button type="button" data-saved-publication="wide-dark" aria-pressed="false"><strong>Wide · dark text</strong><span>Large wide preview · dark authors</span></button>
+        <button type="button" data-saved-publication="wide-muted" aria-pressed="false"><strong>Wide · muted text</strong><span>Large wide preview · muted authors</span></button>
+        <button type="button" data-saved-publication="original" aria-pressed="false"><strong>Original</strong><span>The original publication layout</span></button>
+      </div>
+    </fieldset>
+    <details class="publication-advanced"><summary>Advanced customization</summary>
+    <fieldset class="publication-choices"><legend>Publication starting point</legend>
+      <div class="publication-style-buttons" role="group" aria-label="Publication entry style" aria-describedby="publication-style-description">
+        <button type="button" data-publication-choice="current" aria-pressed="false">Current</button>
+        <button type="button" data-publication-choice="hybrid" aria-pressed="true">Hybrid</button>
+        <button type="button" data-publication-choice="minchen" aria-pressed="false">Minchen</button>
+        <button type="button" data-publication-choice="sophie" aria-pressed="false">Sophie</button>
+        <button type="button" data-publication-choice="efros" aria-pressed="false">Efros</button>
+        <button type="button" data-publication-choice="owen" aria-pressed="false">Owen</button>
+      </div>
+      <p class="publication-style-description" id="publication-style-description">Current type and blue links, wider uncropped images, and venue + resources together.</p>
+      <a class="publication-style-source" id="publication-style-source" hidden target="_blank" rel="noopener noreferrer">View reference ↗</a>
+    </fieldset>
+    <section class="publication-tuning" aria-labelledby="publication-tuning-title">
+      <h3 id="publication-tuning-title">Mix and match</h3>
+      <p class="entry-tuning-hint">Adjustments stay when you change starting point. “Preset” follows that style.</p>
+      <button type="button" class="entry-mix-button" id="publication-try-mix">Try your mix</button>
+      <p class="entry-tuning-hint">Hybrid, current-size square images, current typography, bracketed links, italic venue, one color.</p>
+      <fieldset class="entry-option"><legend>Image shape</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="image" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="image" data-entry-value="square" aria-pressed="true">Square</button>
+          <button type="button" data-entry-option="image" data-entry-value="wide" aria-pressed="false">Wide</button>
+          <button type="button" data-entry-option="image" data-entry-value="natural" aria-pressed="false">Natural</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Image size · independent of shape</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="imageSize" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="imageSize" data-entry-value="current" aria-pressed="true">Original <span class="entry-size-desktop">100px</span><span class="entry-size-mobile">72px</span></button>
+          <button type="button" data-entry-option="imageSize" data-entry-value="medium" aria-pressed="false">Previous <span class="entry-size-desktop">140px</span><span class="entry-size-mobile">100px</span></button>
+          <button type="button" data-entry-option="imageSize" data-entry-value="large" aria-pressed="false">Large <span class="entry-size-desktop">200px</span><span class="entry-size-mobile">140px</span></button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Typography · font, size, spacing</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="font" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="font" data-entry-value="current" aria-pressed="true">Current</button>
+          <button type="button" data-entry-option="font" data-entry-value="serif" aria-pressed="false">Sophie</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Resource links</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="links" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="links" data-entry-value="current" aria-pressed="false">Current</button>
+          <button type="button" data-entry-option="links" data-entry-value="bracketed" aria-pressed="true">Current + [ ]</button>
+          <button type="button" data-entry-option="links" data-entry-value="sophie" aria-pressed="false">Sophie</button>
+          <button type="button" data-entry-option="links" data-entry-value="quiet" aria-pressed="false">Quiet</button>
+          <button type="button" data-entry-option="links" data-entry-value="buttons" aria-pressed="false">Buttons</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Link underline</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="underline" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="underline" data-entry-value="none" aria-pressed="false">None</button>
+          <button type="button" data-entry-option="underline" data-entry-value="solid" aria-pressed="false">Solid</button>
+          <button type="button" data-entry-option="underline" data-entry-value="dotted" aria-pressed="false">Dotted</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Venue</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="venue" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="venue" data-entry-value="regular" aria-pressed="false">Regular</button>
+          <button type="button" data-entry-option="venue" data-entry-value="italic" aria-pressed="true">Italic</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Text color</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="color" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="color" data-entry-value="ink" aria-pressed="false">Dark text</button>
+          <button type="button" data-entry-option="color" data-entry-value="mono" aria-pressed="false">One color</button>
+        </div>
+      </fieldset>
+      <p class="entry-tuning-hint">Typography includes font sizes and spacing. Sophie links use your theme colors.</p>
+      <p class="entry-tuning-hint">Dark text keeps colored links. One color includes links. Both use white text in dark mode.</p>
+      <details class="entry-more-options"><summary>Borders, spacing, and emphasis</summary>
+      <fieldset class="entry-option"><legend>Image border</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="frame" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="frame" data-entry-value="none" aria-pressed="false">None</button>
+          <button type="button" data-entry-option="frame" data-entry-value="thin" aria-pressed="false">Thin</button>
+          <button type="button" data-entry-option="frame" data-entry-value="padded" aria-pressed="false">Padded</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Space between entries</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="spacing" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="spacing" data-entry-value="compact" aria-pressed="false">Compact</button>
+          <button type="button" data-entry-option="spacing" data-entry-value="normal" aria-pressed="false">Normal</button>
+          <button type="button" data-entry-option="spacing" data-entry-value="airy" aria-pressed="false">Airy</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Venue and resources</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="metadata" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="metadata" data-entry-value="combined" aria-pressed="false">Same row</button>
+          <button type="button" data-entry-option="metadata" data-entry-value="separate" aria-pressed="false">Separate rows</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Your name</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="author" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="author" data-entry-value="plain" aria-pressed="false">Plain</button>
+          <button type="button" data-entry-option="author" data-entry-value="bold" aria-pressed="false">Bold</button>
+          <button type="button" data-entry-option="author" data-entry-value="underline" aria-pressed="false">Underline</button>
+          <button type="button" data-entry-option="author" data-entry-value="both" aria-pressed="false">Both</button>
+        </div>
+      </fieldset>
+      </details>
+      <div class="entry-adjustments-footer">
+        <span id="publication-adjustments-state" role="status" aria-live="polite">Custom adjustments applied</span>
+        <button type="button" id="publication-adjustments-reset">Reset adjustments</button>
+      </div>
+    </section>
+    </details>
+    <p class="appearance-hint">Saved in this browser.</p>
+  </div>
+</details>
 </body>
 </html>

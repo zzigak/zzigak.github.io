@@ -1,0 +1,22 @@
+{
+  "name": "nedo-web-sim",
+  "version": "0.6.1",
+  "source": "https://github.com/scottstts/NeDO-Web-Sim",
+  "npmIntegrity": "sha512-Ms9F5cvIVhToHJbCBRBW2uMfkZAABeTUGeRn4yHTODfbaiu24sJUfWdzvn514Gt2jq5f/u5Tob+eQJyGfva8NQ==",
+  "unmodifiedFilesSHA256": {
+    "dist/index.js": "2166d16ed78b88e437386190abeda1b6c9c5d7d81ddc30b2c8ed0029e4ef4e19",
+    "dist/webgl/index.js": "03d30ecdd47ca1220924caae11c9c04103dc29b9fdf8d83304ffa96ad3ec6ff2",
+    "dist/chunks/deviceUtils-BSPCwQ36.js": "d8ea9b92da0b4c9da68a63790a3f6f44760d361939fe2fc9a828a961552471d5",
+    "dist/chunks/weights-wyclCIpH.js": "e6346568593f21766dc31af9e2d4700d21a3bd96c8ccddc557b36a27f7e13df5",
+    "dist/chunks/rigidRef-Dh21N4mB.js": "2059a82cb2871b91db87656f4a4f9ab5d5e7f6a503571a85b53c8407a5ad10db",
+    "assets/weights/nedo-2026-12-05.fp16.nedw": "4abacab7f3881456889c120e1a82a10215efbe62d7afbac4c0825a16bace48c2",
+    "assets/weights/nedo-2026-12-05.fp32.nedw": "3e6d141a712e698187c412a0b49b60dcc3007f7c4baed737f2a97cc9f780df56",
+    "assets/weights/nedo-2026-12-05.manifest.json": "04a0ab6e78b85957194524cbbc476f6d8d2d334aa414f9ad4428a1e1f46738a5",
+    "LICENSE": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    "NOTICE": "3f6898d49d44e9eacfd87c56986d9885391964315bf26bef1801fe8337182354",
+    "package.json": "9d7740c1af61a5480ac8ec00e4c2b5c5959d507a00f3794a42b6cc061dc163f0"
+  },
+  "modifications": [
+    "dist/weights/index.js loads local binary cloth weights instead of eagerly embedding all models; rigid-body weights are omitted."
+  ]
+}

@@ -1,0 +1,119 @@
+/* Publication presets adapted from the references in PUBLICATION-STYLES.md.
+   The current preset deliberately inherits the original entry rules unchanged. */
+.publication-meta{display:contents}
+.publication-summary{display:none}
+html:not([data-publication-style="current"]) .list{font-family:Arial,Helvetica,sans-serif}
+html:not([data-publication-style="current"]) .pa{--pub-ink:var(--ink);--pub-muted:var(--muted);--pub-link:var(--acc);align-items:flex-start;gap:24px;margin-bottom:28px}
+html:not([data-publication-style="current"]) .pa.hl{--pub-ink:#212529;--pub-muted:#6c757d;--pub-link:#007bff}
+html:not([data-publication-style="current"]) .pa .pa-body{min-width:0}
+html:not([data-publication-style="current"]) .pa .tt{margin:0 0 4px;font-size:16px;line-height:1.375;font-weight:600;color:var(--pub-ink)}
+html:not([data-publication-style="current"]) .pa .tt a{color:inherit}
+html:not([data-publication-style="current"]) .pa .au{margin:0 0 6px;font-size:14px;line-height:1.43;font-weight:400;color:var(--pub-ink)}
+html:not([data-publication-style="current"]) .pa .me{font-weight:700;text-decoration:none}
+html:not([data-publication-style="current"]) .publication-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+html:not([data-publication-style="current"]) .pa .ve{margin:0;font-size:14px;line-height:1.43;font-weight:400;font-style:italic;color:var(--pub-ink)}
+html:not([data-publication-style="current"]) .pa .pa-links{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;line-height:1.43}
+html:not([data-publication-style="current"]) .pa .pa-links a{padding:0;white-space:normal;font-weight:400;color:var(--pub-link);text-decoration:none}
+html:not([data-publication-style="current"]) .pa .pa-links a:hover{text-decoration:underline}
+html:not([data-publication-style="current"]) .pa .media{display:flex;align-items:center;justify-content:flex-start;flex:0 0 var(--pub-image-width);width:var(--pub-image-width)}
+html:not([data-publication-style="current"]) .pa .thumb{width:auto;max-width:100%;height:auto;max-height:150px;object-fit:contain;border-radius:0;background:transparent}
+
+/* Minchen: three text blocks; framed teaser and small resource buttons. */
+html[data-publication-style="minchen"] .pa{--pub-image-width:210px;gap:30px;margin-bottom:24px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+html[data-publication-style="minchen"] .pa .tt{font-size:18px;line-height:1.1;font-weight:700;margin:8px 0 10px}
+html[data-publication-style="minchen"] .pa .au{margin-bottom:10px}
+html[data-publication-style="minchen"] .pa .me{font-weight:700}
+html[data-publication-style="minchen"] .pa .media{padding:4px;background:#fff;border:1px solid #ddd;border-radius:4px}
+html[data-publication-style="minchen"] .pa .thumb{max-height:154px;margin:auto}
+html[data-publication-style="minchen"] .pa .pa-links{gap:4px}
+html[data-publication-style="minchen"] .pa .pa-links a{font-size:12px;line-height:18px;padding:1px 5px;border:1px solid transparent;border-radius:3px;background:#efefef;color:#337ab7}
+html[data-publication-style="minchen"] .pa .pa-links a:hover{background:#e1e1e1;text-decoration:none}
+
+/* Sophie: serif type, natural teasers, italic venue and bracketed links in the theme accent. */
+html[data-publication-style="sophie"] .pa{--pub-image-width:160px;--pub-link:var(--acc);align-items:center;font-family:Georgia,"Times New Roman",serif}
+html[data-publication-style="sophie"] .pa .tt{font-weight:600;margin-bottom:2px}
+html[data-publication-style="sophie"] .pa .au{margin-bottom:8px}
+html[data-publication-style="sophie"] .pa .me{font-weight:600}
+html[data-publication-style="sophie"] .pa .media{justify-content:center}
+html[data-publication-style="sophie"] .pa .thumb{max-height:112px}
+html[data-publication-style="sophie"] .pa .pa-links a{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--pub-link);text-decoration:underline dotted;text-underline-offset:3px}
+html[data-publication-style="sophie"] .pa .pa-links a::before,html[data-publication-style="owen"] .pa .pa-links a::before{content:"["}
+html[data-publication-style="sophie"] .pa .pa-links a::after,html[data-publication-style="owen"] .pa .pa-links a::after{content:"]"}
+html[data-paper="black"][data-publication-style="sophie"] .pa:not(.hl){--pub-link:var(--acc)}
+
+/* Efros: large unframed teasers, compact text, blue linked title/authors. */
+html[data-publication-style="efros"] .pa{--pub-image-width:250px;--pub-link:#0000c8;align-items:center;gap:32px;margin-bottom:15px;font-family:Helvetica,Arial,sans-serif}
+html[data-publication-style="efros"] .pa .thumb{max-height:130px}
+html[data-publication-style="efros"] .pa .tt{margin:0;font-size:16px;line-height:1.125;font-weight:700;color:var(--pub-link)}
+html[data-publication-style="efros"] .pa .au{margin:0;font-size:16px;line-height:1.125}
+html[data-publication-style="efros"] .pa .au a{color:var(--pub-link)}
+html[data-publication-style="efros"] .pa .me{font-weight:400}
+html[data-publication-style="efros"] .publication-meta{display:block}
+html[data-publication-style="efros"] .pa .ve{font-size:16px;line-height:1.125}
+html[data-publication-style="efros"] .pa .pa-links{gap:4px 12px;font-size:16px;line-height:1.25;margin-top:3px}
+html[data-paper="black"][data-publication-style="efros"] .pa:not(.hl){--pub-link:#8db8ff}
+
+/* Owen: restrained sans, quiet metadata, a short description beneath it. */
+html[data-publication-style="owen"] .pa{--pub-image-width:140px;gap:20px;margin-bottom:24px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html[data-publication-style="owen"] .pa .tt{font-weight:500;margin:0 0 4px}
+html[data-publication-style="owen"] .pa .au,html[data-publication-style="owen"] .pa .ve{color:var(--pub-muted)}
+html[data-publication-style="owen"] .pa .au{margin:0 0 4px}
+html[data-publication-style="owen"] .pa .me{font-weight:400}
+html[data-publication-style="owen"] .publication-meta{gap:4px 8px}
+html[data-publication-style="owen"] .pa .pa-links{gap:4px 8px}
+html[data-publication-style="owen"] .pa .pa-links a{color:var(--pub-muted)}
+html[data-publication-style="owen"] .pa .thumb{max-height:120px;border:1px solid var(--rule);border-radius:6px}
+html[data-publication-style="owen"] .publication-summary{display:block;margin:5px 0 0;color:var(--pub-muted);font-size:14px;line-height:1.625;font-weight:400}
+
+.appearance .publication-choices{display:block}
+.publication-style-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.publication-style-buttons button{min-height:34px;padding:7px 10px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--muted);font:inherit;text-align:left;cursor:pointer}
+.publication-style-buttons button:hover{color:var(--ink);border-color:#8188a3}
+.publication-style-buttons button[aria-pressed="true"]{border-color:var(--acc);color:var(--ink);background:var(--selection);font-weight:600}
+.publication-style-description{margin:8px 0 4px;font-size:11px;line-height:1.45;color:var(--muted)}
+.publication-style-source{font-size:11px;color:var(--acc);text-underline-offset:2px}
+@media(max-width:62rem){
+  html[data-publication-style="minchen"] .pa{--pub-image-width:180px;gap:24px}
+  html[data-publication-style="efros"] .pa{--pub-image-width:200px;gap:24px}
+}
+@media(max-width:40rem){
+  html:not([data-publication-style="current"]) .pa{gap:16px}
+  html[data-publication-style="minchen"] .pa{--pub-image-width:100%;display:block}
+  html[data-publication-style="minchen"] .pa .media{max-width:240px;margin:0 0 12px}
+  html[data-publication-style="minchen"] .pa .tt{margin-top:0}
+  html[data-publication-style="sophie"] .pa .media{display:none}
+  html[data-publication-style="efros"] .pa{--pub-image-width:100px}
+  html[data-publication-style="efros"] .pa .thumb{max-height:90px}
+  html[data-publication-style="owen"] .pa{--pub-image-width:88px}
+  html[data-publication-style="owen"] .pa .thumb{max-height:88px}
+}
+/* Preserve each preset's color hierarchy over the original dark-mode rules. */
+html[data-paper="black"]:not([data-publication-style="current"]) .pa:not(.hl) .tt,
+html[data-paper="black"]:not([data-publication-style="current"]) .pa:not(.hl) .au,
+html[data-paper="black"]:not([data-publication-style="current"]) .pa:not(.hl) .ve{color:var(--pub-ink)}
+html[data-paper="black"]:not([data-publication-style="current"]) .pa:not(.hl) .pa-links a{color:var(--pub-link)}
+html[data-paper="black"][data-publication-style="efros"] .pa:not(.hl) .tt{color:var(--pub-link)}
+html[data-paper="black"][data-publication-style="owen"] .pa:not(.hl) .au,
+html[data-paper="black"][data-publication-style="owen"] .pa:not(.hl) .ve,
+html[data-paper="black"][data-publication-style="owen"] .pa:not(.hl) .pa-links a{color:var(--pub-muted)}
+html[data-paper="black"][data-publication-style="minchen"] .pa:not(.hl) .pa-links a{color:#337ab7}
+@media(max-width:767px){html[data-publication-style="sophie"] .pa .media{display:none}}
+
+/* Hybrid: current hierarchy and accents, with full teasers and grouped metadata. */
+html[data-publication-style="hybrid"] .pa{--pub-image-width:140px;align-items:center;gap:24px;margin-bottom:24px;font-family:var(--sf)}
+html[data-publication-style="hybrid"] .pa .tt{font-size:20px;line-height:1.2;font-weight:500;margin:0 0 8px}
+html[data-publication-style="hybrid"] .pa .au{font-size:16px;line-height:1.35;color:var(--pub-muted);margin:0 0 7px}
+html[data-publication-style="hybrid"] .pa .me{font-weight:700;text-decoration:underline;text-underline-offset:2px}
+html[data-publication-style="hybrid"] .pa .ve{font-size:15px;font-style:normal;line-height:1.4;color:var(--pub-muted)}
+html[data-publication-style="hybrid"] .pa .pa-links{font-size:15px;line-height:1.4;gap:4px 12px}
+html[data-publication-style="hybrid"] .pa .pa-links a:first-child{text-decoration:underline}
+html[data-publication-style="hybrid"] .pa .thumb{max-height:110px;border-radius:3px}
+html[data-paper="black"][data-publication-style="hybrid"] .pa:not(.hl) .au,
+html[data-paper="black"][data-publication-style="hybrid"] .pa:not(.hl) .ve{color:var(--pub-muted)}
+@media(max-width:40rem){
+  html[data-publication-style="hybrid"] .pa{--pub-image-width:88px;gap:16px;align-items:flex-start}
+  html[data-publication-style="hybrid"] .pa .thumb{max-height:88px}
+  html[data-publication-style="hybrid"] .pa .tt{font-size:18px}
+  html[data-publication-style="hybrid"] .pa .au{font-size:14px}
+  html[data-publication-style="hybrid"] .pa .ve,html[data-publication-style="hybrid"] .pa .pa-links{font-size:14px}
+}
