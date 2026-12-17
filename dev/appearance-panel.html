@@ -1,0 +1,143 @@
+<details class="appearance" id="appearance">
+  <summary>Appearance <span aria-hidden="true">↗</span></summary>
+  <div class="appearance-panel">
+    <p class="appearance-title">Try it on</p>
+    <fieldset><legend>Photo</legend>
+      <button class="photo-choice" type="button" data-photo="graduation" aria-pressed="false"><img src="image/ziga_graduation_narrow.png" alt="" width="64" height="64"><span>Graduation</span></button>
+      <button class="photo-choice" type="button" data-photo="hats" aria-pressed="true"><img src="image/ziga_hats.jpg" alt="" width="64" height="64"><span>Many hats</span></button>
+    </fieldset>
+    <fieldset class="peef-choices" id="peef-settings" hidden><legend>Peef</legend>
+      <label class="sr-only" for="peef-image">Peef image</label>
+      <select id="peef-image"><option value="meme">Unimpressed</option><option value="peef">Paws up</option></select>
+    </fieldset>
+    <fieldset class="paper-choices"><legend>Theme</legend>
+      <button type="button" data-paper-choice="white" aria-pressed="true"><i style="background:#fff"></i>Light</button>
+      <button type="button" data-paper-choice="black" aria-pressed="false"><i style="background:#000"></i>Dark</button>
+    </fieldset>
+    <fieldset class="saved-publication-choices"><legend>Publication style</legend>
+      <div class="publication-style-buttons saved-publication-buttons" role="group" aria-label="Saved publication styles">
+        <button type="button" data-saved-publication="square-dark" aria-pressed="false"><strong>Square · dark text</strong><span>Original square size · dark authors</span></button>
+        <button type="button" data-saved-publication="square-muted" aria-pressed="true"><strong>Square · muted text</strong><span>Original square size · muted authors</span></button>
+        <button type="button" data-saved-publication="wide-dark" aria-pressed="false"><strong>Wide · dark text</strong><span>Large wide preview · dark authors</span></button>
+        <button type="button" data-saved-publication="wide-muted" aria-pressed="false"><strong>Wide · muted text</strong><span>Large wide preview · muted authors</span></button>
+        <button type="button" data-saved-publication="original" aria-pressed="false"><strong>Original</strong><span>The original publication layout</span></button>
+      </div>
+    </fieldset>
+    <details class="publication-advanced"><summary>Advanced customization</summary>
+    <fieldset class="publication-choices"><legend>Publication starting point</legend>
+      <div class="publication-style-buttons" role="group" aria-label="Publication entry style" aria-describedby="publication-style-description">
+        <button type="button" data-publication-choice="current" aria-pressed="false">Current</button>
+        <button type="button" data-publication-choice="hybrid" aria-pressed="true">Hybrid</button>
+        <button type="button" data-publication-choice="minchen" aria-pressed="false">Minchen</button>
+        <button type="button" data-publication-choice="sophie" aria-pressed="false">Sophie</button>
+        <button type="button" data-publication-choice="efros" aria-pressed="false">Efros</button>
+        <button type="button" data-publication-choice="owen" aria-pressed="false">Owen</button>
+      </div>
+      <p class="publication-style-description" id="publication-style-description">Current type and blue links, wider uncropped images, and venue + resources together.</p>
+      <a class="publication-style-source" id="publication-style-source" hidden target="_blank" rel="noopener noreferrer">View reference ↗</a>
+    </fieldset>
+    <section class="publication-tuning" aria-labelledby="publication-tuning-title">
+      <h3 id="publication-tuning-title">Mix and match</h3>
+      <p class="entry-tuning-hint">Adjustments stay when you change starting point. “Preset” follows that style.</p>
+      <button type="button" class="entry-mix-button" id="publication-try-mix">Try your mix</button>
+      <p class="entry-tuning-hint">Hybrid, current-size square images, current typography, bracketed links, italic venue, one color.</p>
+      <fieldset class="entry-option"><legend>Image shape</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="image" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="image" data-entry-value="square" aria-pressed="true">Square</button>
+          <button type="button" data-entry-option="image" data-entry-value="wide" aria-pressed="false">Wide</button>
+          <button type="button" data-entry-option="image" data-entry-value="natural" aria-pressed="false">Natural</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Image size · independent of shape</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="imageSize" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="imageSize" data-entry-value="current" aria-pressed="true">Original <span class="entry-size-desktop">100px</span><span class="entry-size-mobile">72px</span></button>
+          <button type="button" data-entry-option="imageSize" data-entry-value="medium" aria-pressed="false">Previous <span class="entry-size-desktop">140px</span><span class="entry-size-mobile">100px</span></button>
+          <button type="button" data-entry-option="imageSize" data-entry-value="large" aria-pressed="false">Large <span class="entry-size-desktop">200px</span><span class="entry-size-mobile">140px</span></button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Typography · font, size, spacing</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="font" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="font" data-entry-value="current" aria-pressed="true">Current</button>
+          <button type="button" data-entry-option="font" data-entry-value="serif" aria-pressed="false">Sophie</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Resource links</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="links" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="links" data-entry-value="current" aria-pressed="false">Current</button>
+          <button type="button" data-entry-option="links" data-entry-value="bracketed" aria-pressed="true">Current + [ ]</button>
+          <button type="button" data-entry-option="links" data-entry-value="sophie" aria-pressed="false">Sophie</button>
+          <button type="button" data-entry-option="links" data-entry-value="quiet" aria-pressed="false">Quiet</button>
+          <button type="button" data-entry-option="links" data-entry-value="buttons" aria-pressed="false">Buttons</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Link underline</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="underline" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="underline" data-entry-value="none" aria-pressed="false">None</button>
+          <button type="button" data-entry-option="underline" data-entry-value="solid" aria-pressed="false">Solid</button>
+          <button type="button" data-entry-option="underline" data-entry-value="dotted" aria-pressed="false">Dotted</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Venue</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="venue" data-entry-value="preset" aria-pressed="false">Preset</button>
+          <button type="button" data-entry-option="venue" data-entry-value="regular" aria-pressed="false">Regular</button>
+          <button type="button" data-entry-option="venue" data-entry-value="italic" aria-pressed="true">Italic</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Text color</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="color" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="color" data-entry-value="ink" aria-pressed="false">Dark text</button>
+          <button type="button" data-entry-option="color" data-entry-value="mono" aria-pressed="false">One color</button>
+        </div>
+      </fieldset>
+      <p class="entry-tuning-hint">Typography includes font sizes and spacing. Sophie links use your theme colors.</p>
+      <p class="entry-tuning-hint">Dark text keeps colored links. One color includes links. Both use white text in dark mode.</p>
+      <details class="entry-more-options"><summary>Borders, spacing, and emphasis</summary>
+      <fieldset class="entry-option"><legend>Image border</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="frame" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="frame" data-entry-value="none" aria-pressed="false">None</button>
+          <button type="button" data-entry-option="frame" data-entry-value="thin" aria-pressed="false">Thin</button>
+          <button type="button" data-entry-option="frame" data-entry-value="padded" aria-pressed="false">Padded</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Space between entries</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="spacing" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="spacing" data-entry-value="compact" aria-pressed="false">Compact</button>
+          <button type="button" data-entry-option="spacing" data-entry-value="normal" aria-pressed="false">Normal</button>
+          <button type="button" data-entry-option="spacing" data-entry-value="airy" aria-pressed="false">Airy</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Venue and resources</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="metadata" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="metadata" data-entry-value="combined" aria-pressed="false">Same row</button>
+          <button type="button" data-entry-option="metadata" data-entry-value="separate" aria-pressed="false">Separate rows</button>
+        </div>
+      </fieldset>
+      <fieldset class="entry-option"><legend>Your name</legend>
+        <div class="entry-option-buttons">
+          <button type="button" data-entry-option="author" data-entry-value="preset" aria-pressed="true">Preset</button>
+          <button type="button" data-entry-option="author" data-entry-value="plain" aria-pressed="false">Plain</button>
+          <button type="button" data-entry-option="author" data-entry-value="bold" aria-pressed="false">Bold</button>
+          <button type="button" data-entry-option="author" data-entry-value="underline" aria-pressed="false">Underline</button>
+          <button type="button" data-entry-option="author" data-entry-value="both" aria-pressed="false">Both</button>
+        </div>
+      </fieldset>
+      </details>
+      <div class="entry-adjustments-footer">
+        <span id="publication-adjustments-state" role="status" aria-live="polite">Custom adjustments applied</span>
+        <button type="button" id="publication-adjustments-reset">Reset adjustments</button>
+      </div>
+    </section>
+    </details>
+    <p class="appearance-hint">Saved in this browser.</p>
+  </div>
+</details>

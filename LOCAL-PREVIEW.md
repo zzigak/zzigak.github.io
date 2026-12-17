@@ -1,10 +1,12 @@
 # Homepage
 
 Default: **Square · muted text**, hats portrait, light theme.
-The other saved publication styles remain selectable in Appearance:
+Appearance controls are local-preview-only and are absent from the live page.
+On localhost, the other saved publication styles remain selectable in Appearance:
 Square · dark text, Wide · dark text, Wide · muted text, and Original.
 Advanced customization retains all six reference presets and independent controls.
-Visitor preferences are stored per browser and continue to override the default.
+Local preview preferences are stored per browser. The live site ignores those
+preferences and renders the chosen Square muted configuration.
 
 ## Local preview
 
@@ -70,3 +72,10 @@ Chrome is installed elsewhere, and CLOTH_URL for a different local server:
 
 For solver diagnostics, use ?cloth-debug and window.clothDebug. Add
 &cloth-backend=cpu to force the CPU solver. GPU test stepping uses stepAsync(n).
+
+The local-only UI lives in dev/appearance-panel.html. js/local-preview.js loads it
+and the editor script only on localhost, 127.0.0.1 or [::1]. The published index
+contains no Appearance panel and never loads the customizer on the live hostname.
+Square dark and the other variants remain saved in js/appearance.js. To change
+the published design, update the static root attributes and portrait in index.html
+alongside DEFAULT_APPEARANCE; do not put the editor panel back on the live page.

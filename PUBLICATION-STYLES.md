@@ -170,3 +170,12 @@ combination exactly. Theme and portrait choices stay independent.
 Dedicated square/wide images now replace generic crops for Librarian and
 MPMWorlds; 4DCodeBench uses its bunny artwork for wide entries. The original
 publication layout remains available with the updated project figures.
+
+## Local-only author controls
+
+The published page contains no Appearance menu, saved-style buttons, or Advanced
+customizer, and it ignores old browser appearance preferences. The chosen Square
+muted layout is represented directly by index.html's root attributes. On a
+localhost preview, js/local-preview.js loads dev/appearance-panel.html and the
+existing appearance controller. Square dark and all other saved configurations
+remain available there and in source control.

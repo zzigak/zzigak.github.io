@@ -1,6 +1,7 @@
 // Author defaults. Visitor choices are stored per browser.
 const DEFAULT_APPEARANCE = { photo: 'hats', paper: 'white', peef: 'meme', publications: 'hybrid', publicationPreset: 'square-muted' };
 (() => {
+  if(!document.querySelector('#appearance'))return;
   const photos = { graduation: 'image/ziga_graduation_narrow.png', hats: 'image/ziga_hats.jpg' };
   const publicationStyles = {
     current: {description:'Square thumbnails, four text rows, blue links.'},
